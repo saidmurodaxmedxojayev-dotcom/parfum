@@ -1,0 +1,300 @@
+*{
+    font-family: "Kalnia", serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration:none ;
+color: white;
+}
+
+h1{
+font-weight: 500;
+}
+h2{
+    font-weight: 500;
+}
+
+body{
+    background-color: black;
+}
+.gra{
+    color: #C8A16E;
+   
+}
+
+.s7, .s8{
+    background: linear-gradient(90deg, #C8A16E,25%, #754C24, #FFDEA4, #8E653A, #8B6439);
+display: flex;
+    align-items: center;
+    justify-content: center;
+}
+section{
+    height: 788px;
+}
+.s5 img{
+    width: 100%;
+    height: 100%;
+}
+header{
+    background: url(photo_2026-05-25_19-48-24.jpg) no-repeat center/cover;
+}
+nav{
+    max-width: 100%;
+    width: 90%;
+    margin: 0 auto;
+    height: 130px;
+    display: flex;
+    justify-content: space-between;
+    align-items:center ;
+}
+.had1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.ko{
+font-size: 128px;
+}
+.img{
+position: relative;
+right: 60px;
+}
+.he1{
+    position: relative;
+    left: 60px;
+}
+.w805{
+    width: 805px;
+}
+.s1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.s1 h1{
+    font-size: 48px;
+}
+.sss{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+.ra{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 32px;
+    align-items: start;
+    position: relative;
+    top: 100px;
+}
+.p1{
+    position: relative;
+    bottom: 227px;
+    left: 64px;
+}
+.s3{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.w208{
+    font-size: 208px;
+}
+.f48{
+font-size: 48px;
+
+}
+.f43{
+    font-size: 43px;
+}
+.s4{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+flex-direction:column ;
+}
+.t1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 350px;
+}
+.s6 h1{
+    text-align: center;
+margin-top: 160px;
+}
+.go{
+    background-color: #C8A16E;
+    width: 332px;
+    height: 148px;
+}
+.oq{
+    background-color: white;
+    width: 255px;
+    height: 148px;
+}
+.o1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+.ota{
+    margin: 70px 0px;
+    display: flex;
+    justify-content: center;
+    
+    gap: 50px;
+    text-align: start;
+    flex-direction: column;
+}
+.cha{
+    display: flex;
+    align-items: end;
+justify-self: start;
+flex-direction: column;
+position: relative;
+bottom: 70px;
+}
+.s7 img{
+    box-shadow: 0px  30px 50px 5px black;
+    width: 100;
+    height: 700px;
+}
+.s9{
+    background: url(photo_2026-05-25_19-48-24.jpg) no-repeat center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.w525{
+    width: 525px;
+    position: relative;
+    right: 300px;
+    height: 273px;
+}
+footer{
+    height: 700px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 15px;
+}
+.w36{
+    font-size: 36px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
